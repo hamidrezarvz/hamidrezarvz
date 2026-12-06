@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi there, I'm Hamidreza 👋
 
-<!--
-**hamidrezarvz/hamidrezarvz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐍 Python Developer | AI & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Python Developer passionate about Artificial Intelligence and Machine Learning.
+
+- 🤖 Interested in building intelligent systems and developing AI models.
+- 💻 Using Python to turn ideas into practical projects.
+- 🌐 Working with HTML and CSS.
+- 🚀 Always learning, experimenting, and improving my programming skills.
+- 📚 Passionate about technology, problem-solving, and innovation.
+
+🛠️ Skills & Technologies
+
+- Programming Language: Python
+- Artificial Intelligence: Machine Learning, Deep Learning
+- Web Technologies: HTML, CSS
+
+🎯 Interests
+
+- Artificial Intelligence & Machine Learning
+- Building AI Models
+- Software Development
+- Exploring New Technologies
+
+🌱 Currently
+
+Learning, building projects, and exploring new possibilities in AI and software development.
+
+------------------------------------------------------------------------------------------------
+
+⭐ Always curious. Always learning. Always building.
