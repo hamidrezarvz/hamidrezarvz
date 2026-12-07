@@ -1,34 +1,32 @@
-Hi there, I'm Hamidreza 👋
+Hi there!I'm Hamidreza 
 
-🐍 Python Developer | AI & Machine Learning Enthusiast
+ M.Sc. Student in Artificial Intelligence Engineering | AI & Machine Learning Enthusiast
 
-👨‍💻 About Me
+ About Me
 
-I'm a Python Developer passionate about Artificial Intelligence and Machine Learning.
+I'm an M.Sc. student in Artificial Intelligence Engineering.
 
-- 🤖 Interested in building intelligent systems and developing AI models.
-- 💻 Using Python to turn ideas into practical projects.
-- 🌐 Working with HTML and CSS.
-- 🚀 Always learning, experimenting, and improving my programming skills.
-- 📚 Passionate about technology, problem-solving, and innovation.
+- Interested in building intelligent systems and developing AI models.
+- Using Python to turn ideas into practical projects.
+- Always learning, experimenting, and improving my programming skills.
+- Passionate about technology, problem-solving, and innovation.
 
-🛠️ Skills & Technologies
+ Skills & Technologies
 
 - Programming Language: Python
 - Artificial Intelligence: Machine Learning, Deep Learning
 - Web Technologies: HTML, CSS
 
-🎯 Interests
+ Interests
 
 - Artificial Intelligence & Machine Learning
 - Building AI Models
-- Software Development
 - Exploring New Technologies
 
-🌱 Currently
+ Currently
 
-Learning, building projects, and exploring new possibilities in AI and software development.
+Learning, building projects, and exploring new possibilities in AI.
 
 ------------------------------------------------------------------------------------------------
 
-⭐ Always curious. Always learning. Always building.
+ Always curious. Always learning. Always building.
